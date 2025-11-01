@@ -10,7 +10,7 @@
 ## 2. 저장소 클론
 
 ```sh
-[https://github.com/DeveloperAcademy-POSTECH/2025-C6-M12-YesAgile.git](https://github.com/DeveloperAcademy-POSTECH/2025-C6-M12-YesAgile.git)
+[https://github.com/DeveloperAcademy-POSTECH/2025-C6-M12-YesAgile.git]
 cd Project
 cd babyMoa
 ````
