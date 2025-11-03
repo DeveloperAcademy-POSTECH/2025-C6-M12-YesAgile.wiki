@@ -64,8 +64,9 @@ Swift(Xcode) 프로젝트를 관리할 때, 파일을 구성하는 방식에는 
 
 ## 생성 시 주의사항
 
-- Xcode에서 새 그룹을 만들 때 반드시 **“Create folder references”** 옵션을 선택하거나,  
-- Finder에서 폴더를 먼저 만든 후 **“Add Files to [ProjectName]”**으로 추가하세요.  
+- Xcode에서 새 폴더로 만든다.
+- Group은 선택하지 않는다.
+- xCode최신 버젼을 유진한다.  
 - 폴더 이름과 실제 파일명은 **일관성을 유지**합니다.
 
 ---
