@@ -56,24 +56,6 @@ Folder는 실제 macOS 디렉터리 구조에 존재하는 “물리적 분류�
 
 ⸻
 
-5. 예시 구조
-
-babyMoa/
-├── Sources/
-│   ├── Views/
-│   │   ├── Components/
-│   │   │   ├── Growth/
-│   │   │   │   └── GrowthDatePickerSheet.swift
-│   │   │   └── Shared/
-│   ├── ViewModels/
-│   ├── Models/
-│   ├── Utils/
-│   └── Resources/
-│       ├── Assets.xcassets
-│       ├── Colors.swift
-│       └── Fonts.swift
-└── babyMoaApp.swift
-
 📘 폴더 구조와 실제 파일 경로가 완전히 일치해야 함.
 
 ⸻
@@ -87,21 +69,8 @@ babyMoa/
 
 7. 유지보수 가이드
 	•	새로운 기능(feature)을 추가할 때는 해당 기능 단위별 하위 폴더를 생성합니다.
-예:
-
-Feature/
-├── BabyGrowth/
-├── Memory/
-├── Settings/
-
-
 	•	불필요한 Group은 모두 삭제하고 Folder 기반으로 정리합니다.
 	•	폴더 구조 변경 시 반드시 Git 커밋 로그에 구조 변경 이유를 명시합니다.
-예:
-
-🗂️ refactor: 그룹 구조를 폴더 기반으로 정리 (Views/Components/Growth)
-
-
 
 ⸻
 
@@ -116,16 +85,3 @@ Group은 Xcode 내부에서만 의미가 있는 구조이며, 협업 및 자동�
 Folder는 팀 전체의 표준 구조.”
 
 ⸻
-
-🧭 참고 자료
-	•	Apple Developer Documentation – Managing Files and Groups￼
-	•	Xcode Tips: Groups vs Folders Explained￼
-
-⸻
-
-원하신다면 이 문서에
-	•	“팀 폴더 네이밍 규칙 표준 (예: View vs Views 통일)”
-	•	“폴더 생성 및 연결 절차 스크린샷”
-	•	“.gitignore 설정 예시”
-도 추가해드릴 수 있습니다.
-이 중 어떤 항목을 포함해 확장하시겠습니까?
